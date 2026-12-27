@@ -21,11 +21,11 @@
     <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/instrument-sans-latin-standard-normal-BlR06tAo.woff2" />
     <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/anybody-latin-standard-normal-DiWdwMrO.woff2" />
     <script>document.documentElement.classList.add('com-js'); /* se o código não chegar, a tela de carregamento sai sozinha */ setTimeout(function () { document.documentElement.classList.add('largou'); }, 14000);</script>
-    <script type="module" crossorigin src="./assets/index-3yF4_PkK.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CaM0GclD.css">
+    <script type="module" crossorigin src="./assets/index-mUZu75tq.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BEq0C7Jv.css">
   </head>
   <body>
-    <div class="largada" role="status"><span class="so-leitor">Carregando</span><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="largada" role="status"><span class="so-leitor">Carregando</span><div class="largada-a" aria-hidden="true"><span><svg viewBox="0 0 180 100" aria-hidden="true"><path d="M38 0H66L104 100H70L52 52.6 34 100H0ZM76 0H110L128 47.4 146 0H180L142 100H114Z"/></svg><svg class="cheia" viewBox="0 0 180 100" aria-hidden="true"><path d="M38 0H66L104 100H70L52 52.6 34 100H0ZM76 0H110L128 47.4 146 0H180L142 100H114Z"/></svg></span></div><div class="largada-v" aria-hidden="true"><span><svg viewBox="0 0 180 100" aria-hidden="true"><path d="M38 0H66L104 100H70L52 52.6 34 100H0ZM76 0H110L128 47.4 146 0H180L142 100H114Z"/></svg><svg class="cheia" viewBox="0 0 180 100" aria-hidden="true"><path d="M38 0H66L104 100H70L52 52.6 34 100H0ZM76 0H110L128 47.4 146 0H180L142 100H114Z"/></svg></span></div><p class="largada-luzes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></p></div>
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <canvas id="mundo" aria-hidden="true"></canvas>
 
@@ -53,6 +53,7 @@
             <div class="persiana"></div>
           </div>
           <div class="inicio-texto">
+            <svg class="inicio-marca" viewBox="0 0 180 100" aria-hidden="true"><path d="M38 0H66L104 100H70L52 52.6 34 100H0ZM76 0H110L128 47.4 146 0H180L142 100H114Z"/></svg>
             <h1 class="so-leitor">Adriel Victor</h1>
             <p class="inicio-frase">Sou analista de dados. Trabalho com Excel, Power BI, SQL, Python e automação.</p>
             <a class="botao inicio-botao" href="#projetos">Ver os projetos</a>
@@ -137,6 +138,28 @@
             <li style="--fundo: #ff7a1c; --tinta: #21110a"><h3>App do Promotor</h3><p>O promotor de vendas fotografa a exposição do produto, e o registro só vale se ele estiver na loja.</p></li>
           </ol>
         </div>
+        <div class="paineis" data-paineis>
+          <h3>Abra um painel e mexa nos filtros</h3>
+          <div class="paineis-escolha" role="group" aria-label="Painéis">
+            <button type="button" data-mostra="vendas" aria-pressed="true"><strong>Vendas</strong> <span>Power BI</span></button>
+            <button type="button" data-mostra="rh" aria-pressed="false"><strong>RH</strong> <span>Power BI</span></button>
+            <button type="button" data-mostra="excel" aria-pressed="false"><strong>Vendas</strong> <span>Excel</span></button>
+          </div>
+          <div class="paineis-palco">
+            <figure class="painel" data-painel="vendas">
+              <div class="painel-tela"><img src="./media/painel-vendas.webp" alt="Painel de vendas em Power BI, com gráficos por dia, marca e país" width="1794" height="826" loading="lazy" /><a class="botao" href="https://app.powerbi.com/view?r=eyJrIjoiMzc1MjUwMjItZTJkYS00NTViLTkyNjUtMjdmZjQ0ZjgwNGJkIiwidCI6Ijk4NzAxYmY2LTg5ODUtNDAyZC1iNmI5LWE3Zjg5ZmY5MGNkYSJ9" target="_blank" rel="noopener">Abrir o painel</a></div>
+              <figcaption>Vendas por marca, loja, gerente e país, com filtro até o dia.</figcaption>
+            </figure>
+            <figure class="painel" data-painel="rh">
+              <div class="painel-tela"><img src="./media/painel-rh.webp" alt="Painel de RH em Power BI, com horas extras, férias, salário e impostos" width="1477" height="785" loading="lazy" /><a class="botao" href="https://app.powerbi.com/view?r=eyJrIjoiMWE3ZDkwZGQtNDliMS00MDE1LWJlMGEtMWZlZWRhZTlmZTBiIiwidCI6Ijk4NzAxYmY2LTg5ODUtNDAyZC1iNmI5LWE3Zjg5ZmY5MGNkYSJ9" target="_blank" rel="noopener">Abrir o painel</a></div>
+              <figcaption>Horas extras, férias, salário e avaliações, por área e por nível.</figcaption>
+            </figure>
+            <figure class="painel" data-painel="excel">
+              <div class="painel-tela"><img src="./media/painel-excel.webp" alt="Painel de vendas em Excel, com linha do tempo, vendedores, clientes, produtos e filtros" width="1566" height="759" loading="lazy" /></div>
+              <figcaption>Tabela dinâmica com segmentação de dados: ano, categoria, vendedor, região e estado. Aqui vai a imagem.</figcaption>
+            </figure>
+          </div>
+        </div>
       </section>
 
       <section id="fluxo" class="fluxo" data-tom="escuro">
@@ -202,10 +225,13 @@
         <div class="contato-fala">
           <h2 class="titulo contato-titulo" data-encaixe="cheio" data-linhas="4">Puxe assunto: planilha, música ou Fórmula 1</h2>
           <ul class="canais">
+            <li><a href="https://wa.me/5599988206958?text=Oi%2C%20Adriel!%20Vi%20o%20seu%20site." target="_blank" rel="noopener me"><span class="canal-nome">WhatsApp</span> <span class="canal-rotulo">(99) 98820-6958</span></a></li>
+            <li><a href="mailto:adrielvcx@gmail.com"><span class="canal-nome">E-mail</span> <span class="canal-rotulo">adrielvcx@gmail.com</span></a></li>
+            <li><a href="https://www.linkedin.com/in/adriel-victor-92243925b" target="_blank" rel="noopener me"><span class="canal-nome">LinkedIn</span> <span class="canal-rotulo">Adriel Victor</span></a></li>
             <li><a href="https://instagram.com/adriel.victrre" target="_blank" rel="noopener me"><span class="canal-nome">Instagram</span> <span class="canal-rotulo">@adriel.victrre</span></a></li>
             <li><a href="https://github.com/adriel-prog" target="_blank" rel="noopener me"><span class="canal-nome">GitHub</span> <span class="canal-rotulo">adriel-prog</span></a></li>
           </ul>
-          <p class="contato-texto">Me chame no Instagram. No GitHub tenho mais de 70 repositórios, a maioria privada: o que aparece lá é só uma parte.</p>
+          <p class="contato-texto">Me chame no WhatsApp. No GitHub tenho mais de 70 repositórios, a maioria privada: o que aparece lá é só uma parte.</p>
         </div>
         <footer class="rodape">
           <nav id="mapa" aria-label="Mapa do site"><ul>
